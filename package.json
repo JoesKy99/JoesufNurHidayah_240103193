@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
     "$schema": "https://www.schemastore.org/package.json",
+=======
+    "$schema": "https://json.schemastore.org/package.json",
+>>>>>>> d2eb5604e5f158ac842f9402f470afc58e1d002b
     "private": true,
     "type": "module",
     "scripts": {

@@ -11,6 +11,7 @@ return Application::configure(basePath: dirname(__DIR__))
         commands: __DIR__.'/../routes/console.php',
         health: '/up',
     )
+<<<<<<< HEAD
    ->withMiddleware(function (Middleware $middleware) {
 
     // Fix Route [login] not defined (Laravel 11 Sanctum API)
@@ -23,6 +24,11 @@ return Application::configure(basePath: dirname(__DIR__))
 })
 
 
+=======
+    ->withMiddleware(function (Middleware $middleware): void {
+        //
+    })
+>>>>>>> d2eb5604e5f158ac842f9402f470afc58e1d002b
     ->withExceptions(function (Exceptions $exceptions): void {
         //
     })->create();
